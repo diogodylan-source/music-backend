@@ -1,0 +1,10 @@
+POST http://localhost:8080/musics
+Content-Type: application/json
+
+{
+  "title": "In a Darkened Room",
+  "artist": "Skid Row",
+  "lyrics": "She was the girl with the lonely face...",
+  "meaning": "Fala sobre abuso e traumas emocionais.",
+  "curiosities": "Está no álbum Slave to the Grind."
+}
